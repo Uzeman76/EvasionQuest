@@ -1,0 +1,17 @@
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.exe
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.deps.json
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.runtimeconfig.json
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.runtimeconfig.dev.json
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.dll
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\bin\Debug\net10.0\EvasionQuest.pdb
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.AssemblyInfoInputs.cache
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.AssemblyInfo.cs
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.csproj.CoreCompileInputs.cache
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.sourcelink.json
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.dll
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\refint\EvasionQuest.dll
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.pdb
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQuest.genruntimeconfig.cache
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\ref\EvasionQuest.dll
+C:\Users\justi\Desktop\Cours\Projet\EvasionQuest\EvasionQuest\obj\Debug\net10.0\EvasionQ.0C5BB41B.Up2Date
