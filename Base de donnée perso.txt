@@ -1,0 +1,64 @@
+CREATE TABLE Question(
+   id INTEGER,
+   question TEXT NOT NULL,
+   est_boss NUMERIC NOT NULL,
+   type_question TEXT NOT NULL,
+   PRIMARY KEY(id),
+   UNIQUE(question)
+);
+
+CREATE TABLE Salle(
+   id INTEGER,
+   nom TEXT NOT NULL,
+   ordre INTEGER NOT NULL,
+   PRIMARY KEY(id),
+   UNIQUE(nom)
+);
+
+CREATE TABLE Gardien(
+   id INTEGER,
+   nom_gardien TEXT NOT NULL,
+   vies INTEGER NOT NULL,
+   temps_limite INTEGER NOT NULL,
+   id_1 INTEGER NOT NULL,
+   PRIMARY KEY(id),
+   UNIQUE(id_1),
+   UNIQUE(nom_gardien),
+   FOREIGN KEY(id_1) REFERENCES Salle(id)
+);
+
+CREATE TABLE Joueur(
+   id INTEGER,
+   pseudo TEXT NOT NULL,
+   PRIMARY KEY(id),
+   UNIQUE(pseudo)
+);
+
+CREATE TABLE Partie(
+   id INTEGER,
+   score INTEGER,
+   date_creation TEXT NOT NULL,
+   statut TEXT NOT NULL,
+   id_1 INTEGER NOT NULL,
+   id_2 INTEGER NOT NULL,
+   PRIMARY KEY(id),
+   FOREIGN KEY(id_1) REFERENCES Salle(id),
+   FOREIGN KEY(id_2) REFERENCES Joueur(id)
+);
+
+CREATE TABLE reponse(
+   id INTEGER,
+   texte TEXT NOT NULL,
+   est_vrai NUMERIC NOT NULL,
+   id_1 INTEGER NOT NULL,
+   PRIMARY KEY(id),
+   FOREIGN KEY(id_1) REFERENCES Question(id)
+);
+
+CREATE TABLE correspond(
+   id INTEGER,
+   id_1 INTEGER,
+   PRIMARY KEY(id, id_1),
+   FOREIGN KEY(id) REFERENCES Question(id),
+   FOREIGN KEY(id_1) REFERENCES Salle(id)
+);

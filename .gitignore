@@ -1,7 +1,5 @@
 # Fichiers à ignorer selon votre demande
 *.pdf
-*.loo
-*.lo1
 *.db
 *.sqbpro
 
