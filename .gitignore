@@ -1,13 +1,129 @@
-# Fichiers à ignorer selon votre demande
-*.pdf
+# ========================================
+# .gitignore complet pour EvasionQuest
+# ========================================
+
+# ========================================
+# Fichiers de bases de données et cache
+# ========================================
+
+# Bases de données SQLite principales
 *.db
+*.sqlite
+*.sqlite3
 *.sqbpro
 
-# Fichiers temporaires et bases de données SQLite associés (optionnel mais recommandé)
+# Fichiers de journalisation SQLite
 *.db-journal
 *.db-wal
 *.db-shm
 
-# Fichiers système courants (Windows / macOS)
+# Fichiers de cache
+*.cache
+*.tmp
+*.temp
+
+# ========================================
+# Fichiers système Windows / macOS / Linux
+# ========================================
+
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Windows
 Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.pdf
+
+# Dossiers de cache Windows
+$RECYCLE.BIN/
+
+# ========================================
+# Fichiers temporaires et logs
+# ========================================
+
+# Fichiers temporaires
+*.tmp
+*.bak
+*.swp
+*~
+.cache
+.nocache
+
+# Logs de débogage
+*.log
+
+# IDEs et éditeurs de code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+.*.swp
+.*.swo
+*.subl-*
+.project
+.settings/
+.classpath
+.nbproject/
+.buildpath/
+.bin/
+
+# ========================================
+# Fichiers de compilation et build
+# ========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Node.js (si nécessaire)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Maven (si nécessaire)
+target/
+pom.xml.tag
+pom.xml.git
+pom.properties
+pom.release.xml
+
+# Gradle (si nécessaire)
+.gradle/
+build/
+
+# ========================================
+# Fichiers de développement spécifiques
+# ========================================
+
+# Bases de données temporaires
+*.db-journal
+
+# Archives temporaires
+*.tar.gz
+*.zip
