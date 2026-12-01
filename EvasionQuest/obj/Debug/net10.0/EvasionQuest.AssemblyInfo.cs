@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("EvasionQuest")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+987504bd606d3ff87157613cd68fe917e1db7871")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+871790f796920fb9c2e327496990a67d321e101b")]
 [assembly: System.Reflection.AssemblyProductAttribute("EvasionQuest")]
 [assembly: System.Reflection.AssemblyTitleAttribute("EvasionQuest")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

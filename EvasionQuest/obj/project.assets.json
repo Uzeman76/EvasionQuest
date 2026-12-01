@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\justi\\Desktop\\Cours\\Projet\\EvasionQuest\\EvasionQuest\\EvasionQuest.csproj",
+      "projectUniqueName": "C:\\Users\\justi\\Desktop\\Projet\\EvasionQuest\\EvasionQuest\\EvasionQuest.csproj",
       "projectName": "EvasionQuest",
-      "projectPath": "C:\\Users\\justi\\Desktop\\Cours\\Projet\\EvasionQuest\\EvasionQuest\\EvasionQuest.csproj",
+      "projectPath": "C:\\Users\\justi\\Desktop\\Projet\\EvasionQuest\\EvasionQuest\\EvasionQuest.csproj",
       "packagesPath": "C:\\Users\\justi\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\justi\\Desktop\\Cours\\Projet\\EvasionQuest\\EvasionQuest\\obj\\",
+      "outputPath": "C:\\Users\\justi\\Desktop\\Projet\\EvasionQuest\\EvasionQuest\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\justi\\AppData\\Roaming\\NuGet\\NuGet.Config",
